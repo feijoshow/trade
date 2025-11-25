@@ -1,0 +1,9 @@
+streamlit==1.28.0
+ccxt==2.0.0
+pandas==2.2.2
+plotly==5.15.0
+python-telegram-bot==13.15
+PyYAML==6.0
+websocket-client==1.6.3
+pytest==7.3.2
+numpy==1.26.5

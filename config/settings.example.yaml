@@ -1,0 +1,21 @@
+exchange: binance
+symbol: BTC/USDT
+timeframe: 1m
+poll_interval_seconds: 5
+indicators:
+  sma_short: 9
+  sma_long: 21
+  rsi_period: 14
+  macd_fast: 12
+  macd_slow: 26
+  macd_signal: 9
+  bollinger_window: 20
+  bollinger_std: 2
+notifier:
+  telegram_token: ""
+  telegram_chat_id: ""
+automation:
+  enabled: false
+  dry_run: true
+  max_loss_percent: 1.0
+  cooldown_seconds: 300
